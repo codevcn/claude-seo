@@ -1,8 +1,8 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-11-29T11:45:21.9284135Z",
-    "upstream_commit":  "c067311b497eff49110b73d4be33bdd3d7e6b40d",
-    "upstream_tag":  "v2.6.3",
+    "updated_at":  "2026-12-04T05:24:23.6469062Z",
+    "upstream_commit":  "f317970ffd379e0ace12876190f6d08695323f64",
+    "upstream_tag":  "v2.7.1",
     "skills":  [
                    "seo",
                    "seo-agentic",
